@@ -1,0 +1,34 @@
+{
+    "1": {
+        "name": "Roses",
+        "price": 13.75,
+        "benefits": [
+            "Aesthetic appeal",
+            "Used in perfumes"
+        ]
+    },
+    "2": {
+        "name": "Sunflowers",
+        "price": 20,
+        "benefits": [
+            "Produces edible seeds",
+            "Brightens gardens"
+        ]
+    },
+    "3": {
+        "name": "Orchids",
+        "price": 25,
+        "benefits": [
+            "Symbol of beauty",
+            "Requires minimal maintenance"
+        ]
+    },
+    "4": {
+        "name": "Peace Lilies",
+        "price": 25,
+        "benefits": [
+            "Improves air quality",
+            "Beautiful houseplant"
+        ]
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "1": {
+        "name": "Hoe",
+        "price": 26
+    },
+    "2": {
+        "name": "Sickle",
+        "price": 35
+    },
+    "3": {
+        "name": "Shovel",
+        "price": 15
+    },
+    "4": {
+        "name": "Fertilizer",
+        "price": 16
+    },
+    "5": {
+        "name": "Plant Pot",
+        "sizes": {
+            "Large": 18,
+            "Medium": 15,
+            "Small": 13
+        }
+    },
+    "6": {
+        "name": "Water Sprayer",
+        "sizes": {
+            "10m": 30,
+            "5m": 20,
+            "1m": 10
+        }
+    }
+}

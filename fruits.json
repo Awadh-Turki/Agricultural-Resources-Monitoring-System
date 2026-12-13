@@ -1,0 +1,50 @@
+{
+    "1": {
+        "name": "Durian",
+        "price": 10,
+        "benefits": [
+            "Rich in nutrients",
+            "Boosts energy"
+        ]
+    },
+    "2": {
+        "name": "Rambutan",
+        "price": 5,
+        "benefits": [
+            "Improves digestion",
+            "Strengthens immunity"
+        ]
+    },
+    "3": {
+        "name": "Mangosteen",
+        "price": 8,
+        "benefits": [
+            "Rich in antioxidants",
+            "Supports heart health"
+        ]
+    },
+    "4": {
+        "name": "Cempedak",
+        "price": 6,
+        "benefits": [
+            "Good source of fiber",
+            "Boosts metabolism"
+        ]
+    },
+    "5": {
+        "name": "Lansat",
+        "price": 7,
+        "benefits": [
+            "Promotes healthy skin",
+            "Rich in vitamins"
+        ]
+    },
+    "6": {
+        "name": "Starfruit",
+        "price": 9,
+        "benefits": [
+            "Boosts immunity",
+            "Rich in vitamin C"
+        ]
+    }
+}

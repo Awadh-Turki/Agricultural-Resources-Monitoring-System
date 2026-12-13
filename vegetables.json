@@ -1,0 +1,58 @@
+{
+    "1": {
+        "name": "Cucumber",
+        "price": 5,
+        "benefits": [
+            "Hydrating the body",
+            "Maintaining heart and blood vessel health"
+        ]
+    },
+    "2": {
+        "name": "Tomatoes",
+        "price": 7,
+        "benefits": [
+            "Strengthening bones",
+            "Controlling diabetes"
+        ]
+    },
+    "3": {
+        "name": "Cauliflower",
+        "price": 3,
+        "benefits": [
+            "Detoxification",
+            "Improving digestion"
+        ]
+    },
+    "4": {
+        "name": "Potatoes",
+        "price": 8,
+        "benefits": [
+            "Bone protection",
+            "Promoting heart health"
+        ]
+    },
+    "5": {
+        "name": "Green Peppers",
+        "price": 3,
+        "benefits": [
+            "Bone protection",
+            "Promoting heart health"
+        ]
+    },
+    "6": {
+        "name": "Spinach",
+        "price": 2,
+        "benefits": [
+            "Cancer prevention",
+            "Immune system support"
+        ]
+    },
+    "7": {
+        "name": "Beans",
+        "price": 3,
+        "benefits": [
+            "Strengthening bones",
+            "Maintaining a healthy pregnancy"
+        ]
+    }
+}
